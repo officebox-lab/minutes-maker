@@ -1,0 +1,2 @@
+openai-whisper==20231117
+httpx==0.28.1
